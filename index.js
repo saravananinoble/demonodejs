@@ -128,7 +128,12 @@ app.put("/UpdateMobileStock", async (req, res) => {
 });
 
 
-
+// =======================
+// get (app version)
+// =======================
+app.get("/appVersions", async (req, res) => {
+  res.json({ version: "1" });
+});
 
 
 
